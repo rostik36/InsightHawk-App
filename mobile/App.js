@@ -903,16 +903,16 @@ const StockChart = ({ data, timeFrame, onTimeFrameChange }) => {
   // Step 3: Apply padding only when NOT using custom auto-scale
   // This prevents the double-padding bug that pushed candlesticks outside chart bounds
   const isUsingCustomScale = yAxisScale.min !== null || yAxisScale.max !== null;
-  const finalPadding = isUsingCustomScale ? 0 : valueRange * 0.1; // 10% padding only for auto-scale
-  const finalPaddedMinValue = minValue - finalPadding;
-  const finalPaddedMaxValue = maxValue + finalPadding;
+  const finalPadding = isUsingCustomScale ? 0 : dataRange * 0.1; // 10% padding only for auto-scale
+  const finalPaddedMinValue = dataMinValue - finalPadding;
+  const finalPaddedMaxValue = dataMaxValue + finalPadding;
   const finalPaddedRange = finalPaddedMaxValue - finalPaddedMinValue;
   
   // Debug: Log scaling calculations for troubleshooting
   console.log('📊 [SCALING] Y-axis scaling values calculated:', {
     mode: isUsingCustomScale ? 'CUSTOM (auto-centered)' : 'AUTO (data-based)',
     dataRange: `${dataMinValue.toFixed(2)} - ${dataMaxValue.toFixed(2)}`,
-    activeRange: `${minValue.toFixed(2)} - ${maxValue.toFixed(2)}`,
+    activeRange: `${dataMinValue.toFixed(2)} - ${dataMaxValue.toFixed(2)}`,
     finalRange: `${finalPaddedMinValue.toFixed(2)} - ${finalPaddedMaxValue.toFixed(2)}`,
     paddingApplied: finalPadding.toFixed(2),
     customScaleActive: isUsingCustomScale
@@ -971,7 +971,7 @@ const StockChart = ({ data, timeFrame, onTimeFrameChange }) => {
     setXAxisOffset(0);
     // Auto-scale instead of completely resetting
     setTimeout(() => {
-      autoScaleYAxis(chartData, 0);
+      autoScaleYAxis(data, 0);
     }, 100);
   };
   
