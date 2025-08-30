@@ -1,0 +1,505 @@
+{
+  "companies": {
+    "AAPL": {
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "market_cap_category": "mega_cap",
+      "volatility": "low",
+      "trending_score": 9,
+      "interest_level": "very_high",
+      "classification_tags": ["tech_giant", "consumer", "hardware", "services", "dividend_aristocrat"],
+      "description": "Consumer electronics and services giant",
+      "market_cap_range": "$3T+",
+      "avg_daily_volume": "high"
+    },
+    "GOOGL": {
+      "name": "Alphabet Inc. Class A",
+      "sector": "Technology",
+      "industry": "Internet & Direct Marketing Retail",
+      "market_cap_category": "mega_cap",
+      "volatility": "medium",
+      "trending_score": 9,
+      "interest_level": "very_high",
+      "classification_tags": ["tech_giant", "advertising", "cloud", "ai", "autonomous_vehicles"],
+      "description": "Search engine and cloud services giant",
+      "market_cap_range": "$1.5T+",
+      "avg_daily_volume": "high"
+    },
+    "MSFT": {
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "industry": "Systems Software",
+      "market_cap_category": "mega_cap",
+      "volatility": "low",
+      "trending_score": 9,
+      "interest_level": "very_high",
+      "classification_tags": ["tech_giant", "enterprise", "cloud", "ai", "productivity"],
+      "description": "Enterprise software and cloud services",
+      "market_cap_range": "$3T+",
+      "avg_daily_volume": "high"
+    },
+    "AMZN": {
+      "name": "Amazon.com, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Internet & Direct Marketing Retail",
+      "market_cap_category": "mega_cap",
+      "volatility": "medium",
+      "trending_score": 8,
+      "interest_level": "very_high",
+      "classification_tags": ["ecommerce", "cloud", "logistics", "streaming", "advertising"],
+      "description": "E-commerce and cloud computing leader",
+      "market_cap_range": "$1.5T+",
+      "avg_daily_volume": "high"
+    },
+    "META": {
+      "name": "Meta Platforms, Inc.",
+      "sector": "Technology",
+      "industry": "Interactive Media & Services",
+      "market_cap_category": "mega_cap",
+      "volatility": "high",
+      "trending_score": 8,
+      "interest_level": "very_high",
+      "classification_tags": ["social_media", "vr_ar", "advertising", "metaverse"],
+      "description": "Social media and virtual reality company",
+      "market_cap_range": "$800B+",
+      "avg_daily_volume": "very_high"
+    },
+    "TSLA": {
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Auto Manufacturers",
+      "market_cap_category": "large_cap",
+      "volatility": "very_high",
+      "trending_score": 10,
+      "interest_level": "extreme",
+      "classification_tags": ["electric_vehicles", "energy_storage", "autonomous_driving", "clean_energy", "meme_stock"],
+      "description": "Electric vehicles and clean energy",
+      "market_cap_range": "$800B+",
+      "avg_daily_volume": "extreme"
+    },
+    "NVDA": {
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "market_cap_category": "mega_cap",
+      "volatility": "very_high",
+      "trending_score": 10,
+      "interest_level": "extreme",
+      "classification_tags": ["semiconductors", "ai", "gaming", "data_centers", "autonomous_vehicles"],
+      "description": "AI and graphics processing leader",
+      "market_cap_range": "$2T+",
+      "avg_daily_volume": "extreme"
+    },
+    "NFLX": {
+      "name": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "market_cap_category": "large_cap",
+      "volatility": "high",
+      "trending_score": 7,
+      "interest_level": "high",
+      "classification_tags": ["streaming", "content", "entertainment", "subscription"],
+      "description": "Streaming entertainment platform",
+      "market_cap_range": "$200B+",
+      "avg_daily_volume": "high"
+    },
+    "AMD": {
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "market_cap_category": "large_cap",
+      "volatility": "very_high",
+      "trending_score": 9,
+      "interest_level": "very_high",
+      "classification_tags": ["semiconductors", "cpus", "gpus", "ai", "gaming"],
+      "description": "Processor and graphics chip maker",
+      "market_cap_range": "$300B+",
+      "avg_daily_volume": "very_high"
+    },
+    "CRM": {
+      "name": "Salesforce, Inc.",
+      "sector": "Technology",
+      "industry": "Application Software",
+      "market_cap_category": "large_cap",
+      "volatility": "medium",
+      "trending_score": 7,
+      "interest_level": "high",
+      "classification_tags": ["saas", "crm", "enterprise", "cloud"],
+      "description": "Customer relationship management software",
+      "market_cap_range": "$200B+",
+      "avg_daily_volume": "medium"
+    },
+    "JNJ": {
+      "name": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "industry": "Pharmaceuticals",
+      "market_cap_category": "mega_cap",
+      "volatility": "low",
+      "trending_score": 5,
+      "interest_level": "medium",
+      "classification_tags": ["pharmaceuticals", "medical_devices", "consumer_health", "dividend_aristocrat"],
+      "description": "Healthcare products and pharmaceuticals",
+      "market_cap_range": "$400B+",
+      "avg_daily_volume": "medium"
+    },
+    "PFE": {
+      "name": "Pfizer Inc.",
+      "sector": "Healthcare",
+      "industry": "Pharmaceuticals",
+      "market_cap_category": "large_cap",
+      "volatility": "medium",
+      "trending_score": 6,
+      "interest_level": "medium",
+      "classification_tags": ["pharmaceuticals", "vaccines", "covid_play", "dividend"],
+      "description": "Global pharmaceutical company",
+      "market_cap_range": "$200B+",
+      "avg_daily_volume": "high"
+    },
+    "MRNA": {
+      "name": "Moderna, Inc.",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "market_cap_category": "mid_cap",
+      "volatility": "extreme",
+      "trending_score": 8,
+      "interest_level": "high",
+      "classification_tags": ["biotechnology", "mrna", "vaccines", "covid_play", "speculative"],
+      "description": "mRNA therapeutics and vaccines",
+      "market_cap_range": "$50B+",
+      "avg_daily_volume": "very_high"
+    },
+    "GILD": {
+      "name": "Gilead Sciences, Inc.",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "market_cap_category": "large_cap",
+      "volatility": "medium",
+      "trending_score": 5,
+      "interest_level": "medium",
+      "classification_tags": ["biotechnology", "antivirals", "hiv", "hepatitis", "dividend"],
+      "description": "Antiviral drug developer",
+      "market_cap_range": "$100B+",
+      "avg_daily_volume": "medium"
+    },
+    "JPM": {
+      "name": "JPMorgan Chase & Co.",
+      "sector": "Financial Services",
+      "industry": "Banks—Diversified",
+      "market_cap_category": "mega_cap",
+      "volatility": "medium",
+      "trending_score": 6,
+      "interest_level": "medium",
+      "classification_tags": ["banking", "investment_banking", "financial_services", "dividend"],
+      "description": "Largest US bank by assets",
+      "market_cap_range": "$500B+",
+      "avg_daily_volume": "high"
+    },
+    "BAC": {
+      "name": "Bank of America Corporation",
+      "sector": "Financial Services",
+      "industry": "Banks—Diversified",
+      "market_cap_category": "large_cap",
+      "volatility": "medium",
+      "trending_score": 5,
+      "interest_level": "medium",
+      "classification_tags": ["banking", "consumer_banking", "investment_services", "dividend"],
+      "description": "Major US consumer and commercial bank",
+      "market_cap_range": "$300B+",
+      "avg_daily_volume": "very_high"
+    },
+    "V": {
+      "name": "Visa Inc.",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "market_cap_category": "mega_cap",
+      "volatility": "low",
+      "trending_score": 6,
+      "interest_level": "high",
+      "classification_tags": ["payments", "fintech", "network", "dividend_growth"],
+      "description": "Global payments technology company",
+      "market_cap_range": "$500B+",
+      "avg_daily_volume": "medium"
+    },
+    "MA": {
+      "name": "Mastercard Incorporated",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "market_cap_category": "mega_cap",
+      "volatility": "low",
+      "trending_score": 6,
+      "interest_level": "high",
+      "classification_tags": ["payments", "fintech", "network", "dividend_growth"],
+      "description": "Global payments technology company",
+      "market_cap_range": "$400B+",
+      "avg_daily_volume": "medium"
+    },
+    "PYPL": {
+      "name": "PayPal Holdings, Inc.",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "market_cap_category": "large_cap",
+      "volatility": "high",
+      "trending_score": 7,
+      "interest_level": "high",
+      "classification_tags": ["fintech", "digital_payments", "ecommerce", "cryptocurrency"],
+      "description": "Digital payments platform",
+      "market_cap_range": "$100B+",
+      "avg_daily_volume": "high"
+    },
+    "GME": {
+      "name": "GameStop Corp.",
+      "sector": "Consumer Discretionary",
+      "industry": "Specialty Retail",
+      "market_cap_category": "small_cap",
+      "volatility": "extreme",
+      "trending_score": 10,
+      "interest_level": "extreme",
+      "classification_tags": ["meme_stock", "gaming", "retail", "short_squeeze", "speculative"],
+      "description": "Video game retailer and meme stock",
+      "market_cap_range": "$10B+",
+      "avg_daily_volume": "extreme"
+    },
+    "AMC": {
+      "name": "AMC Entertainment Holdings, Inc.",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "market_cap_category": "small_cap",
+      "volatility": "extreme",
+      "trending_score": 9,
+      "interest_level": "very_high",
+      "classification_tags": ["meme_stock", "entertainment", "theaters", "short_squeeze", "speculative"],
+      "description": "Movie theater chain and meme stock",
+      "market_cap_range": "$5B+",
+      "avg_daily_volume": "extreme"
+    },
+    "COIN": {
+      "name": "Coinbase Global, Inc.",
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "market_cap_category": "mid_cap",
+      "volatility": "extreme",
+      "trending_score": 9,
+      "interest_level": "very_high",
+      "classification_tags": ["cryptocurrency", "fintech", "exchange", "speculative", "crypto_proxy"],
+      "description": "Cryptocurrency exchange platform",
+      "market_cap_range": "$50B+",
+      "avg_daily_volume": "very_high"
+    },
+    "PLTR": {
+      "name": "Palantir Technologies Inc.",
+      "sector": "Technology",
+      "industry": "Software—Infrastructure",
+      "market_cap_category": "mid_cap",
+      "volatility": "very_high",
+      "trending_score": 8,
+      "interest_level": "high",
+      "classification_tags": ["big_data", "analytics", "government", "ai", "speculative"],
+      "description": "Big data analytics platform",
+      "market_cap_range": "$30B+",
+      "avg_daily_volume": "very_high"
+    },
+    "RIVN": {
+      "name": "Rivian Automotive, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Auto Manufacturers",
+      "market_cap_category": "mid_cap",
+      "volatility": "extreme",
+      "trending_score": 8,
+      "interest_level": "high",
+      "classification_tags": ["electric_vehicles", "ev_startup", "amazon_backed", "speculative", "growth"],
+      "description": "Electric vehicle manufacturer",
+      "market_cap_range": "$20B+",
+      "avg_daily_volume": "very_high"
+    },
+    "LCID": {
+      "name": "Lucid Group, Inc.",
+      "sector": "Consumer Discretionary",
+      "industry": "Auto Manufacturers",
+      "market_cap_category": "small_cap",
+      "volatility": "extreme",
+      "trending_score": 7,
+      "interest_level": "medium",
+      "classification_tags": ["electric_vehicles", "ev_startup", "luxury", "speculative", "spac"],
+      "description": "Luxury electric vehicle manufacturer",
+      "market_cap_range": "$10B+",
+      "avg_daily_volume": "high"
+    },
+    "ARKK": {
+      "name": "ARK Innovation ETF",
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "market_cap_category": "mid_cap",
+      "volatility": "very_high",
+      "trending_score": 8,
+      "interest_level": "high",
+      "classification_tags": ["etf", "innovation", "disruptive_technology", "growth", "cathie_wood"],
+      "description": "Innovation-focused ETF",
+      "market_cap_range": "$10B+",
+      "avg_daily_volume": "very_high"
+    },
+    "SPY": {
+      "name": "SPDR S&P 500 ETF Trust",
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "market_cap_category": "mega_cap",
+      "volatility": "low",
+      "trending_score": 6,
+      "interest_level": "high",
+      "classification_tags": ["etf", "index", "benchmark", "low_cost", "diversified"],
+      "description": "S&P 500 index ETF",
+      "market_cap_range": "$400B+",
+      "avg_daily_volume": "extreme"
+    },
+    "QQQ": {
+      "name": "Invesco QQQ Trust",
+      "sector": "Financial Services", 
+      "industry": "Asset Management",
+      "market_cap_category": "large_cap",
+      "volatility": "medium",
+      "trending_score": 7,
+      "interest_level": "high",
+      "classification_tags": ["etf", "nasdaq", "technology", "growth", "index"],
+      "description": "NASDAQ-100 index ETF",
+      "market_cap_range": "$200B+",
+      "avg_daily_volume": "extreme"
+    },
+    "BTC-USD": {
+      "name": "Bitcoin USD",
+      "sector": "Cryptocurrency",
+      "industry": "Digital Currency",
+      "market_cap_category": "mega_cap",
+      "volatility": "extreme",
+      "trending_score": 10,
+      "interest_level": "extreme",
+      "classification_tags": ["cryptocurrency", "digital_gold", "store_of_value", "decentralized", "volatile"],
+      "description": "Leading cryptocurrency",
+      "market_cap_range": "$1T+",
+      "avg_daily_volume": "extreme"
+    },
+    "ETH-USD": {
+      "name": "Ethereum USD",
+      "sector": "Cryptocurrency",
+      "industry": "Digital Currency",
+      "market_cap_category": "large_cap",
+      "volatility": "extreme",
+      "trending_score": 9,
+      "interest_level": "very_high",
+      "classification_tags": ["cryptocurrency", "smart_contracts", "defi", "nft", "ethereum"],
+      "description": "Smart contract blockchain platform",
+      "market_cap_range": "$400B+",
+      "avg_daily_volume": "extreme"
+    }
+  },
+  "groups": {
+    "mega_cap_tech": {
+      "description": "Technology companies with market cap over $1T",
+      "symbols": ["AAPL", "MSFT", "GOOGL", "NVDA"],
+      "characteristics": ["stable_growth", "dividend_potential", "low_volatility", "high_volume"]
+    },
+    "meme_stocks": {
+      "description": "Stocks popular with retail investors and social media",
+      "symbols": ["TSLA", "GME", "AMC", "PLTR"],
+      "characteristics": ["extreme_volatility", "social_media_driven", "high_short_interest", "speculative"]
+    },
+    "healthcare_pharma": {
+      "description": "Healthcare and pharmaceutical companies",
+      "symbols": ["JNJ", "PFE", "MRNA", "GILD"],
+      "characteristics": ["regulatory_risk", "clinical_trials", "dividend_income", "defensive"]
+    },
+    "fintech_payments": {
+      "description": "Financial technology and payment processors",
+      "symbols": ["V", "MA", "PYPL", "COIN"],
+      "characteristics": ["digital_transformation", "network_effects", "growth_potential", "regulatory_risk"]
+    },
+    "electric_vehicles": {
+      "description": "Electric vehicle manufacturers and related companies",
+      "symbols": ["TSLA", "RIVN", "LCID"],
+      "characteristics": ["high_growth_potential", "extreme_volatility", "regulatory_support", "competition"]
+    },
+    "ai_semiconductor": {
+      "description": "AI and semiconductor companies",
+      "symbols": ["NVDA", "AMD"],
+      "characteristics": ["ai_boom", "cyclical", "high_growth", "extreme_volatility"]
+    },
+    "streaming_entertainment": {
+      "description": "Streaming and entertainment companies",
+      "symbols": ["NFLX", "AMC"],
+      "characteristics": ["subscription_model", "content_costs", "competition", "covid_impact"]
+    },
+    "etfs_index": {
+      "description": "Exchange-traded funds and index trackers",
+      "symbols": ["SPY", "QQQ", "ARKK"],
+      "characteristics": ["diversified", "low_cost", "passive_income", "market_exposure"]
+    },
+    "cryptocurrency": {
+      "description": "Digital currencies and crypto assets",
+      "symbols": ["BTC-USD", "ETH-USD"],
+      "characteristics": ["24_7_trading", "extreme_volatility", "regulatory_risk", "speculative"]
+    },
+    "high_volatility": {
+      "description": "Stocks with very high price movements",
+      "symbols": ["TSLA", "GME", "AMC", "MRNA", "NVDA", "COIN", "RIVN", "LCID"],
+      "characteristics": ["day_trading", "options_activity", "news_sensitive", "extreme_moves"]
+    },
+    "dividend_stocks": {
+      "description": "Companies with regular dividend payments",
+      "symbols": ["AAPL", "MSFT", "JNJ", "V", "MA", "JPM", "BAC"],
+      "characteristics": ["income_generation", "stable_companies", "lower_volatility", "mature_businesses"]
+    },
+    "growth_stocks": {
+      "description": "Companies with high growth potential",
+      "symbols": ["NVDA", "AMD", "TSLA", "MRNA", "PLTR", "RIVN"],
+      "characteristics": ["high_pe_ratios", "reinvest_earnings", "future_potential", "higher_risk"]
+    }
+  },
+  "watchlists": {
+    "most_active": {
+      "description": "Most actively traded stocks by volume",
+      "symbols": ["SPY", "QQQ", "TSLA", "NVDA", "AMD", "GME", "AMC", "META"],
+      "priority": "high"
+    },
+    "earnings_movers": {
+      "description": "Stocks that move significantly on earnings",
+      "symbols": ["TSLA", "NVDA", "NFLX", "META", "GOOGL", "MSFT", "AMD"],
+      "priority": "high"
+    },
+    "sector_leaders": {
+      "description": "Leading companies in each sector",
+      "symbols": ["AAPL", "MSFT", "JNJ", "JPM", "V", "TSLA", "NVDA"],
+      "priority": "medium"
+    },
+    "speculative_plays": {
+      "description": "High-risk, high-reward speculative investments",
+      "symbols": ["GME", "AMC", "MRNA", "COIN", "PLTR", "RIVN", "LCID"],
+      "priority": "low"
+    },
+    "crypto_proxies": {
+      "description": "Stocks correlated with cryptocurrency",
+      "symbols": ["COIN", "TSLA", "NVDA", "PYPL"],
+      "priority": "medium"
+    }
+  },
+  "scraping_priorities": {
+    "high_priority": {
+      "description": "Scrape every 15 minutes during market hours",
+      "symbols": ["SPY", "QQQ", "TSLA", "NVDA", "AAPL", "MSFT"],
+      "interval_minutes": 15
+    },
+    "medium_priority": {
+      "description": "Scrape every hour during market hours",
+      "symbols": ["GOOGL", "META", "AMZN", "AMD", "GME", "AMC", "NFLX"],
+      "interval_minutes": 60
+    },
+    "low_priority": {
+      "description": "Scrape daily after market close",
+      "symbols": ["JNJ", "PFE", "JPM", "BAC", "V", "MA"],
+      "interval_minutes": 1440
+    },
+    "speculative": {
+      "description": "Scrape when volatility is high",
+      "symbols": ["MRNA", "COIN", "PLTR", "RIVN", "LCID"],
+      "interval_minutes": 30
+    }
+  }
+}
