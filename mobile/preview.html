@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InsightHawk Mobile Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .phone-frame {
+            width: 375px;
+            height: 667px;
+            background: #000;
+            border-radius: 30px;
+            padding: 10px;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .screen {
+            width: 100%;
+            height: 100%;
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .status-bar {
+            height: 20px;
+            background: #2196F3;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 15px;
+            color: white;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .header {
+            height: 60px;
+            background: #2196F3;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .content {
+            flex: 1;
+            padding: 20px;
+            height: calc(100% - 140px);
+            overflow-y: auto;
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .status-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .status {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #4CAF50;
+            text-transform: uppercase;
+        }
+
+        .detail {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 3px;
+        }
+
+        .refresh-button {
+            background: #2196F3;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.2s;
+        }
+
+        .refresh-button:hover {
+            background: #1976D2;
+        }
+
+        .tab-bar {
+            height: 60px;
+            background: white;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+        }
+
+        .tab {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .tab.active {
+            color: #2196F3;
+        }
+
+        .tab:not(.active) {
+            color: #666;
+        }
+
+        .tab-icon {
+            width: 24px;
+            height: 24px;
+            margin-bottom: 4px;
+            background: currentColor;
+            border-radius: 2px;
+        }
+
+        .tab-label {
+            font-size: 10px;
+            font-weight: 500;
+        }
+
+        .company-card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .company-symbol {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2196F3;
+        }
+
+        .company-name {
+            font-size: 14px;
+            color: #333;
+            margin-top: 2px;
+        }
+
+        .company-sector {
+            font-size: 12px;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .loading {
+            text-align: center;
+            color: #666;
+            margin-top: 50px;
+        }
+
+        .screen-stocks {
+            display: none;
+        }
+
+        .screen-stocks.active {
+            display: block;
+        }
+
+        .stocks-list {
+            height: calc(100% - 80px);
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="phone-frame">
+        <div class="screen">
+            <div class="status-bar">
+                <span>9:41</span>
+                <span>📶 📡 100%</span>
+            </div>
+            
+            <div class="header" id="header-title">Dashboard</div>
+            
+            <!-- Dashboard Screen -->
+            <div class="content" id="dashboard-screen">
+                <div class="title">InsightHawk</div>
+                <div class="subtitle">Market Insights Platform</div>
+                
+                <div class="status-card">
+                    <div class="card-title">Backend Status</div>
+                    <div class="status" id="status-text">HEALTHY</div>
+                    <div class="detail">Companies in DB: <span id="companies-count">Loading...</span></div>
+                    <div class="detail">Uptime: <span id="uptime">Loading...</span></div>
+                </div>
+
+                <button class="refresh-button" onclick="refreshStatus()">Refresh Status</button>
+            </div>
+
+            <!-- Stocks Screen -->
+            <div class="content screen-stocks" id="stocks-screen">
+                <div class="title">Stock List</div>
+                <div class="subtitle" id="stocks-count">Loading Companies...</div>
+                
+                <div class="stocks-list" id="stocks-list">
+                    <div class="loading">Loading companies...</div>
+                </div>
+            </div>
+
+            <div class="tab-bar">
+                <div class="tab active" onclick="showScreen('dashboard')">
+                    <div class="tab-icon"></div>
+                    <div class="tab-label">Home</div>
+                </div>
+                <div class="tab" onclick="showScreen('stocks')">
+                    <div class="tab-icon"></div>
+                    <div class="tab-label">Stocks</div>
+                </div>
+                <div class="tab" onclick="showScreen('settings')">
+                    <div class="tab-icon"></div>
+                    <div class="tab-label">Settings</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE_URL = 'http://127.0.0.1:8001';
+
+        function showScreen(screen) {
+            // Hide all screens
+            document.getElementById('dashboard-screen').style.display = 'none';
+            document.getElementById('stocks-screen').classList.remove('active');
+            
+            // Remove active class from all tabs
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            
+            // Show selected screen
+            if (screen === 'dashboard') {
+                document.getElementById('dashboard-screen').style.display = 'block';
+                document.getElementById('header-title').textContent = 'Dashboard';
+                document.querySelector('.tab').classList.add('active');
+            } else if (screen === 'stocks') {
+                document.getElementById('stocks-screen').classList.add('active');
+                document.getElementById('header-title').textContent = 'Companies';
+                document.querySelectorAll('.tab')[1].classList.add('active');
+                loadStocks();
+            } else if (screen === 'settings') {
+                document.getElementById('header-title').textContent = 'Settings';
+                document.querySelectorAll('.tab')[2].classList.add('active');
+                // Settings screen would go here
+            }
+        }
+
+        async function refreshStatus() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/health`);
+                const data = await response.json();
+                
+                document.getElementById('status-text').textContent = data.status.toUpperCase();
+                document.getElementById('status-text').style.color = data.status === 'healthy' ? '#4CAF50' : '#F44336';
+                document.getElementById('companies-count').textContent = data.components?.database?.companies || 'N/A';
+                document.getElementById('uptime').textContent = data.uptime ? Math.round(data.uptime) + 's' : 'N/A';
+            } catch (error) {
+                document.getElementById('status-text').textContent = 'ERROR';
+                document.getElementById('status-text').style.color = '#F44336';
+                document.getElementById('companies-count').textContent = 'N/A';
+                document.getElementById('uptime').textContent = 'N/A';
+                console.error('Failed to fetch health status:', error);
+            }
+        }
+
+        async function loadStocks() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/api/companies?limit=20`);
+                const data = await response.json();
+                
+                const stocksList = document.getElementById('stocks-list');
+                const stocksCount = document.getElementById('stocks-count');
+                
+                stocksCount.textContent = `${data.companies.length} Companies`;
+                
+                stocksList.innerHTML = '';
+                data.companies.forEach(company => {
+                    const card = document.createElement('div');
+                    card.className = 'company-card';
+                    card.innerHTML = `
+                        <div class="company-symbol">${company.symbol}</div>
+                        <div class="company-name">${company.name}</div>
+                        <div class="company-sector">${company.sector}</div>
+                    `;
+                    stocksList.appendChild(card);
+                });
+            } catch (error) {
+                document.getElementById('stocks-list').innerHTML = '<div class="loading">Failed to load companies</div>';
+                console.error('Failed to fetch companies:', error);
+            }
+        }
+
+        // Load initial status
+        refreshStatus();
+    </script>
+</body>
+</html>
