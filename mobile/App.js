@@ -886,10 +886,7 @@ const StockChart = ({ data, timeFrame, onTimeFrameChange }) => {
    * - After: Custom scale with no padding = proper positioning
    */
   
-    // Simple data calculations
-  if (!data || data.length === 0) {
-    return <Text>No data available</Text>;
-  }
+  // Simple data calculations
   
   const allValues = data.reduce((acc, d) => [...acc, d.open, d.high, d.low, d.close], []);
   const dataMinValue = Math.min(...allValues);
